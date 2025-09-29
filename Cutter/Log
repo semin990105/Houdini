@@ -1,0 +1,20 @@
+    Launched at: 2021_3_15_0.21:40
+    Neither the MAYA_APP_DIR nor the MAYA_USER_DIR environment variable has been set.
+    Warning: DirPresetsPanel.addDefaultDirectories() - cannot find maya at "C:/Documents and Settings/My Documents/maya".
+    Warning: DirPresetsPanel.addDefaultDirectories() - cannot find maya at "C:/Users/Documents/maya".
+    Error: OslUtils.getAnyBin() - cannot find Arnold or Rman!
+    Error: OslUtils.getAnyBin() - cannot find Arnold or Rman!
+Cutter version: 8.3.6
+[CutterLF is a minor extension of MetalLF - UI_Delegates.CutterLF]
+Built: Thursday April 22 2021
+Host OS is Windows 10
+Users account name is "Prisms"
+The environment variable "CUTTER_USERS_DIR" has not been found.
+The environment variable "CUTTER_APP_DIR" has not been found.
+Users $HOME directory is "C:\Users\Prisms"
+Users PWD is "C:\HOU\bin\Cutter"
+
+    Info:KAbstractWindow.removeMayaClient table size is 0
+    Warning: Preferences.updateBackup() regenerating "prefs.ini"
+    Error 2: Preferences.updateBackup() unable to read "prefs.ini"
+Cutter exited at 2021_3_15_0.22:67

@@ -1,0 +1,11 @@
+===================================
+DATE: Friday 15 October 2021 at 0:15 AM
+VERSION: 8.3.6
+---
+openedPath: C:\HOU\houdini18.5\script\vfl\move_point.vfl
+closedPath: C:\HOU\houdini18.5\script\vfl\move_point.vfl
+openedAt: Friday 15 October 2021 at 0:14 AM
+closedAt: Friday 15 October 2021 at 0:15 AM
+openedBytes: 106
+closedBytes: 106
+saved: 1
